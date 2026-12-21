@@ -19,4 +19,6 @@ group :jekyll_plugins do
     gem 'rouge'
     gem 'jekyll-analytics'
     gem 'jekyll-admin'
+    # No longer a default gem since Ruby 3.4; liquid 4 needs it
+    gem 'bigdecimal'
 end
